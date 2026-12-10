@@ -1,4 +1,3 @@
-
 # Phemelo Mogotsi
 
 **Software Developer | Python & Web Development**
@@ -42,7 +41,7 @@ A South African-focused platform designed to help students explore university an
 
 **Technologies:** Python, Flask, SQLAlchemy, SQLite
 
-[View ApplyForMe on GitHub](https://github.com/phemelomogotsi3-hash/ApplyForMe)
+*Private repository — currently under development.*
 
 ### 02. Kasi Kota
 
@@ -91,6 +90,8 @@ A website demonstration focused on presenting salon services, creating a profess
 ## Contact
 
 **GitHub:** [phemelomogotsi3-hash](https://github.com/phemelomogotsi3-hash)
+
+**Portfolio:** [View my portfolio](https://my-first-site-7ns.pages.dev/)
 
 I welcome opportunities to collaborate, contribute to meaningful projects, and develop practical digital solutions.
 
